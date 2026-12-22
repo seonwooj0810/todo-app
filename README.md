@@ -1,6 +1,6 @@
 # Todo App — Feature-first Architecture Example
 
-Next.js 15 (App Router) + TypeScript + Tailwind CSS 기반의 Todo 앱.
+Next.js 16 (App Router) + TypeScript + Tailwind CSS 기반의 Todo 앱.
 Feature-first(Vertical Slice) 아키텍처를 적용한 예시 프로젝트입니다.
 
 ## 실행 방법
