@@ -1,6 +1,13 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Tailwind 4부터 버튼 기본 커서가 default라 이전 모양을 유지한다. */
+@layer base {
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
 
 html,
 body {
