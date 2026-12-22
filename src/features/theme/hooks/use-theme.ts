@@ -27,6 +27,8 @@ export function useTheme() {
 
   useEffect(() => {
     const initial = getInitialTheme();
+    // 서버 렌더링 결과와 맞추려고 저장된 테마는 마운트 뒤에 읽는다.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setTheme(initial);
     applyTheme(initial);
   }, []);
